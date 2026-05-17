@@ -1,0 +1,6 @@
+C:\Users\Shark\source\repos\UdemyEjemplos\Data\bin\Debug\Data.dll
+C:\Users\Shark\source\repos\UdemyEjemplos\Data\bin\Debug\Data.pdb
+C:\Users\Shark\source\repos\UdemyEjemplos\Data\obj\Debug\Data.csproj.AssemblyReference.cache
+C:\Users\Shark\source\repos\UdemyEjemplos\Data\obj\Debug\Data.csproj.CoreCompileInputs.cache
+C:\Users\Shark\source\repos\UdemyEjemplos\Data\obj\Debug\Data.dll
+C:\Users\Shark\source\repos\UdemyEjemplos\Data\obj\Debug\Data.pdb

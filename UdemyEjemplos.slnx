@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Data/Data.csproj" Id="209f0342-b860-4ba6-822a-a44029f028a5" />
+  <Project Path="Logica/Logica.csproj" Id="b6c8f645-d188-4c31-ad00-18737ce6cde7" />
+  <Project Path="WindowsEjemplo/SistemaEstudiantil.csproj" Id="29444b06-5a7f-4816-8d9f-b0114ffd11d8" />
+</Solution>
